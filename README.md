@@ -80,6 +80,7 @@ I turn raw, messy data into answers people can act on. I clean it, model it, aut
 
 ---
 
+<!--
 ## 🛠️ Tech Stack
 
 **Languages & data**
@@ -101,8 +102,7 @@ I turn raw, messy data into answers people can act on. I clean it, model it, aut
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
----
+-->
 
 ## 🌐 Connect with Me
 
