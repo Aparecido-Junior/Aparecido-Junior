@@ -34,9 +34,9 @@ I turn raw, messy data into answers people can act on. I clean it, model it, aut
 
 | Cumulative return vs Ibovespa | Performance leaderboard |
 |---|---|
-| ![Cumulative returns](assets/stocks_cumulative_returns.png) | ![Leaderboard](assets/stocks_leaderboard.png) |
+| ![Cumulative returns](https://raw.githubusercontent.com/Aparecido-Junior/Daily_Brazilian_Stock_Report/main/docs/assets/cumulative_returns.png) | ![Leaderboard](https://raw.githubusercontent.com/Aparecido-Junior/Daily_Brazilian_Stock_Report/main/docs/assets/leaderboard.png) |
 
-🔒 *Private repository — code walkthrough available on request.*
+👉 **[View the project](https://github.com/Aparecido-Junior/Daily_Brazilian_Stock_Report)** — the charts above refresh automatically every trading day.
 
 ---
 
